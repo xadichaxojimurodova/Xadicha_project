@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pink Aesthetic ✨</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #fdeef4; /* soft pastel pink */
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* Navbar */
+        .navbar {
+            background: linear-gradient(135deg, #ff9ecb, #ffc2e6);
+            border-bottom: 3px solid #ff7eb3;
+            box-shadow: 0 4px 15px rgba(255, 105, 180, 0.3);
+            padding: 12px 20px;
+        }
+
+        .navbar-brand {
+            color: #fff !important;
+            font-weight: 700;
+            font-size: 24px;
+            text-shadow: 1px 1px 4px rgba(255,255,255,0.6);
+        }
+
+        .nav-link {
+            color: #fff !important;
+            font-weight: 600;
+            margin-right: 10px;
+            transition: all 0.3s ease;
+        }
+
+        .nav-link:hover {
+            color: #ffe6f2 !important;
+            text-shadow: 0 0 8px #fff;
+            transform: scale(1.05);
+        }
+
+        .dropdown-menu {
+            background: linear-gradient(180deg, #ffcce6, #ffd6f2);
+            border-radius: 15px;
+            padding: 10px 0;
+            box-shadow: 0 6px 15px rgba(255,105,180,0.2);
+        }
+
+        .dropdown-item {
+            color: #ff4fa3;
+            font-weight: 500;
+            transition: all 0.2s;
+        }
+
+        .dropdown-item:hover {
+            background-color: #ff9ecb;
+            color: #fff;
+            transform: translateX(5px);
+        }
+
+        .btn-outline-success {
+            border-color: #ff8ab3;
+            color: #ff8ab3;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .btn-outline-success:hover {
+            background-color: #ff8ab3;
+            color: #fff;
+            box-shadow: 0 4px 10px rgba(255,105,180,0.3);
+        }
+
+        .form-control {
+            border-radius: 12px;
+            border: 2px solid #ffc2d9;
+            transition: all 0.3s;
+        }
+
+        .form-control:focus {
+            box-shadow: 0 0 8px rgba(255,105,180,0.3);
+            border-color: #ff7eb3;
+        }
+    </style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#">✨ UzumPink ✨</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Products</a></li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">More</a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Action</a></li>
+                        <li><a class="dropdown-item" href="#">Another action</a></li>
+                        <li><hr class="dropdown-divider"></li>
+                        <li><a class="dropdown-item" href="#">Something else</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a class="nav-link disabled">Disabled</a></li>
+            </ul>
+            <form class="d-flex ms-3">
+                <input class="form-control me-2" type="search" placeholder="Search products...">
+                <button class="btn btn-outline-success" type="submit">Search</button>
+            </form>
+        </div>
+    </div>
+</nav>
+
+{% block content %}
+{% endblock %}
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
